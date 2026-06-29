@@ -1,2 +1,0 @@
-[console_scripts]
-ratelimit-adjuster = ratelimit_adjuster.cli:main
